@@ -101,7 +101,7 @@ Additional steps:
 3. Run SQL pipeline:
 
    ```bash
-   psql -d retail -f sql/schema_and_etl.sql
+   psql -d retail -f schema_and_etl.sql
    ```
 4. Run the Python notebook/script for clustering
 
