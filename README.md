@@ -113,9 +113,7 @@ Additional steps:
 customer-segmentation-rfm/
 │
 ├── schema_and_etl.sql
-│
 ├── egmentation.ipynb
-│
 ├── README.md
 └── .gitignore
 ```
